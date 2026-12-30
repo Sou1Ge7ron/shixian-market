@@ -1,0 +1,69 @@
+[
+  {
+    "IndexName": "latest",
+    "MgoKeySchema": {
+      "MgoIndexKeys": [
+        {
+          "Name": "createdAt",
+          "Direction": "-1",
+          "Type": "long"
+        }
+      ],
+      "MgoIsUnique": false
+    }
+  },
+  {
+    "IndexName": "owner_latest",
+    "MgoKeySchema": {
+      "MgoIndexKeys": [
+        {
+          "Name": "ownerId",
+          "Direction": "1",
+          "Type": "varchar"
+        },
+        {
+          "Name": "createdAt",
+          "Direction": "-1",
+          "Type": "long"
+        }
+      ],
+      "MgoIsUnique": false
+    }
+  },
+  {
+    "IndexName": "category_latest",
+    "MgoKeySchema": {
+      "MgoIndexKeys": [
+        {
+          "Name": "category",
+          "Direction": "1",
+          "Type": "varchar"
+        },
+        {
+          "Name": "createdAt",
+          "Direction": "-1",
+          "Type": "long"
+        }
+      ],
+      "MgoIsUnique": false
+    }
+  },
+  {
+    "IndexName": "price_latest",
+    "MgoKeySchema": {
+      "MgoIndexKeys": [
+        {
+          "Name": "priceCents",
+          "Direction": "1",
+          "Type": "int"
+        },
+        {
+          "Name": "createdAt",
+          "Direction": "-1",
+          "Type": "long"
+        }
+      ],
+      "MgoIsUnique": false
+    }
+  }
+]

@@ -1,0 +1,4 @@
+node_modules/
+unpackage/
+.hbuilderx/
+uniCloud-alipay/cloudfunctions/shixian-market/identity.local.json

@@ -1,0 +1,69 @@
+{
+  "bsonType": "object",
+  "required": [
+    "ownerId",
+    "seller",
+    "title",
+    "titleLower",
+    "description",
+    "category",
+    "condition",
+    "delivery",
+    "priceCents",
+    "images",
+    "createdAt",
+    "updatedAt"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "bsonType": "string"
+    },
+    "ownerId": {
+      "bsonType": "string"
+    },
+    "seller": {
+      "bsonType": "string"
+    },
+    "title": {
+      "bsonType": "string"
+    },
+    "titleLower": {
+      "bsonType": "string"
+    },
+    "description": {
+      "bsonType": "string"
+    },
+    "category": {
+      "bsonType": "string"
+    },
+    "condition": {
+      "bsonType": "string"
+    },
+    "delivery": {
+      "bsonType": "string"
+    },
+    "priceCents": {
+      "bsonType": "int"
+    },
+    "createdAt": {
+      "bsonType": "long"
+    },
+    "updatedAt": {
+      "bsonType": "long"
+    },
+    "images": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "string"
+      },
+      "minItems": 1,
+      "maxItems": 3
+    }
+  }
+}

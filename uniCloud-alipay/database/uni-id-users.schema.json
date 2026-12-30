@@ -1,0 +1,60 @@
+{
+  "bsonType": "object",
+  "required": [
+    "username",
+    "nickname",
+    "password",
+    "salt",
+    "source"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "bsonType": "string"
+    },
+    "username": {
+      "bsonType": "string"
+    },
+    "nickname": {
+      "bsonType": "string"
+    },
+    "password": {
+      "bsonType": "string"
+    },
+    "salt": {
+      "bsonType": "string"
+    },
+    "source": {
+      "bsonType": "string"
+    },
+    "status": {
+      "bsonType": "int"
+    },
+    "register_date": {
+      "bsonType": "long"
+    },
+    "last_login_date": {
+      "bsonType": "long"
+    },
+    "last_login_ip": {
+      "bsonType": "string"
+    },
+    "token": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "string"
+      }
+    },
+    "role": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "string"
+      }
+    }
+  }
+}

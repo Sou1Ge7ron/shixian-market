@@ -1,0 +1,5 @@
+{
+  "tokenSecret": "<请运行 node scripts/init-cloud-config.cjs 生成本地签名密钥>",
+  "tokenExpiresIn": 7200,
+  "maxTokenLength": 10
+}

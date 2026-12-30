@@ -1,0 +1,50 @@
+page {
+  background: #faf8f1;
+  color: #27241e;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+view, text, input, textarea, button, image, navigator, swiper { box-sizing: border-box; }
+button { margin: 0; padding: 0 28rpx; border: 0; font: inherit; }
+button::after { border: 0; }
+.screen { max-width: 960px; margin: 0 auto; padding: 0 32rpx 48rpx; }
+.narrow { max-width: 620px; padding-top: 28rpx; }
+.button-primary, .button-light, .button-outline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 88rpx;
+  border-radius: 999px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.button-primary { background: #ffd63c; color: #27241e; }
+.button-light { background: #fff5cd; color: #332b16; }
+.button-outline { background: #fffdf8; border: 1px solid #e9e3d3; color: #373027; }
+.button-primary[disabled], .button-outline[disabled] { opacity: .6; }
+.eyebrow { color: #796018; font-size: 23rpx; font-weight: 700; letter-spacing: 3rpx; }
+.title { display: block; font-size: 46rpx; font-weight: 800; line-height: 1.2; }
+.muted { color: #746e61; }
+.panel { background: #fffdf8; border: 1px solid #eee8d9; border-radius: 30rpx; }
+.label { display: block; font-weight: 700; margin-bottom: 12rpx; }
+.field { margin-bottom: 26rpx; }
+.input, .textarea, .picker-value {
+  display: block;
+  width: 100%;
+  padding: 0 24rpx;
+  min-height: 88rpx;
+  font-size: 29rpx;
+  background: #f7f4eb;
+  border: 1px solid #ede6d7;
+  border-radius: 18rpx;
+}
+.textarea { height: 210rpx; padding: 20rpx 24rpx; }
+.picker-value { display: flex; align-items: center; justify-content: space-between; }
+.error { display: block; color: #a73521; padding: 4rpx 0 20rpx; }
+.block-link { display: block; text-align: center; margin-top: 32rpx; font-weight: 700; color: #755716; }
+.screen-head { padding: calc(var(--status-bar-height, 0px) + 30rpx) 0 28rpx; }
+.screen-head .muted { display: block; margin-top: 10rpx; }
+@media (min-width: 720px) {
+  .screen { padding-left: 28px; padding-right: 28px; }
+}
